@@ -1,0 +1,6 @@
+fastapi==0.139.0
+uvicorn==0.49.0
+httpx==0.28.1
+-r requirements-docs.txt
+pypdfium2==5.13.0
+Pillow>=10.4.0
